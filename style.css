@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Key point: to center an element with flex you must set the container (here body) to display:flex and give it a height. 
+height:100vh makes the body full viewport height — without it vertical centering doesn’t work.*/
+
+body {
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+}
+
+.profilecard {
+    position: relative;
+    width: 370px;
+    background: #fff;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    /*         H  V   B */
+}
+
+.profilecard::after {
+    content: "";
+    position: absolute;
+    background: rgba(7, 226, 189, 0.1);
+    height: 44%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    border-radius: 20px 20px 0 0;
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    padding: 3px;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid brown;
+    object-fit: cover;
+    display: block;
+    z-index: 5;
+}
+
+.text-data {
+    text-align: center;
+    color: #333;
+}
+
+.name {
+    font-size: 20px;
+    font-weight: 600;
+    display: block;
+    margin-top: 20px;
+}
+
+.job {
+    font-size: 15px;
+    font-weight: 400;
+    display: block;
+    margin-top: 1px;
+}
+
+.media-buttons {
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.media-buttons .link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.buttons .button {
+    border: none;
+    border-radius: 4px;
+    background: rgba(45, 206, 61, 0.1);
+    padding: 7px 17px;
+    color: rgba(239, 19, 7, 0.1);
+    font-weight: 900;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: rgba(11, 160, 229, 0.1);
+}
+
+.analystics {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.analystics .data {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 0 10px;
+    border-right: 2px dashed grey;
+    color: rgb(11, 229, 98);
+}
+
+.analystics .data:last-child {
+    border-right: none;
+}
+
+@media (max-width:420px) {
+    .profile-card {
+        width: 90%;
+        padding: 18px;
+    }
+    .image {
+        width: 120px;
+        height: 120px;
+    }
+}
